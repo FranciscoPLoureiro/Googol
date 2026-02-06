@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Search Engine - Googol</title>
+</head>
+<body>
+    <div>
+        <h1>Search Word</h1>
+    </div>
+
+    <div>
+        <form action="/search" method="post">
+            <label for="url">URL:</label>
+            <input type="text" id="url" name="url" placeholder="banana" required/>
+            <button type="submit">Search Word</button>
+        </form>
+
+        <form action="/" method="get">
+            <button type="submit">Back to main Menu</button>
+        </form>
+    </div>
+
+    <div>
+        <h2>Search Results</h2>
+        <ul>
+            <li th:each="result : ${results}">
+                <a th:href="result" th:text="${result}">Result</a>
+            </li>
+        </ul>
+</body>
+</html>

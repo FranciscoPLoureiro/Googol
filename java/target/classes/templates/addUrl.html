@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Adicionar URL - Googol</title>
+</head>
+<body>
+    <div>
+        <h1>Adicionar URL</h1>
+    </div>
+
+    <div>
+        <form action="/addUrlToQueue" method="post">
+            <label for="url">URL:</label>
+            <input type="text" id="url" name="url" placeholder="https://example.com" required/>
+            <button type="submit">Add link to Queue</button>
+        </form>
+
+        <form action="/" method="get">
+            <button type="submit">Back to main Menu</button>
+        </form>
+</body>
+</html>

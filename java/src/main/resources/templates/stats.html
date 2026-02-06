@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Stats - Googol</title>
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+    <script src="/app.js"></script>
+</head>
+<body>
+    <div>
+        <h1>Stats</h1>
+    </div>
+
+    <div>
+
+        <form action="/" method="get">
+            <button type="submit">Back to main Menu</button>
+        </form>
+    </div>
+
+    <div>
+        <a class="btn btn-lg btn-primary" href="#" role="button" id="connect">Connect</a>
+        <div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Messages</th>
+                    </tr>
+                </thead>
+                <tbody id="messages">
+                </tbody>
+                </table>
+        </div>
+    </div>
+</body>
+</html>
